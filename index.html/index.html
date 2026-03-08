@@ -1,0 +1,61 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html>\
+<head>\
+<title>T-Shirt Designer</title>\
+<link rel="stylesheet" href="style.css">\
+<script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.0/fabric.min.js"></script>\
+</head>\
+\
+<body>\
+\
+<h1>Design Your Shirt</h1>\
+\
+<div class="container">\
+\
+<div class="controls">\
+\
+<h3>Add Design</h3>\
+\
+<button onclick="addDesign('designs/design1.png')">Design 1</button>\
+<button onclick="addDesign('designs/design2.png')">Design 2</button>\
+\
+<h3>Add Text</h3>\
+\
+<input type="text" id="textInput" placeholder="Enter text">\
+\
+<select id="fontSelect">\
+<option value="Arial">Arial</option>\
+<option value="Impact">Impact</option>\
+<option value="Courier New">Courier</option>\
+<option value="Times New Roman">Times</option>\
+</select>\
+\
+<button onclick="addText()">Add Text</button>\
+\
+<h3>Shirt Side</h3>\
+\
+<button onclick="front()">Front</button>\
+<button onclick="back()">Back</button>\
+\
+<h3>Total</h3>\
+\
+<p>$<span id="price">20</span></p>\
+\
+</div>\
+\
+\
+<canvas id="canvas" width="500" height="600"></canvas>\
+\
+</div>\
+\
+<script src="script.js"></script>\
+\
+</body>\
+</html>}
